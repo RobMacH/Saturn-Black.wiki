@@ -17,7 +17,7 @@ Welcome to the Saturn-Black wiki! This project revolves around developing an AI 
 
 ## System Integration
 
-The system integration requires the functionality of the onboard microphone from the Thingy:52 to stream ambient audio data in ADPCM compressed 16-bit 16 kHz format. Placing the Thingy:52 unit strategically throughout level 1 and 2 of the building, the microphone will record the audio and through the MQTT protocol, the streamed audio data will be transmitted to the processing unit (PC) for analysis. AI or ML-based models are then developed to interpret the audio data from the Thingy:52's microphone to determine the user's location within the designated areas. A graphical user interface (GUI) and the M5 Core2 platform will then display the determined location and graphical representations of the data.
+The system integration requires the functionality of the onboard microphone from the Thingy:52 to stream ambient audio data in ADPCM compressed 16-bit 16 kHz format. Placing the Thingy:52 unit strategically throughout level 1 and 2 of the building, the microphone will record the audio and through the MQTT protocol, the streamed audio data will be transmitted to the processing unit (PC) for analysis. AI or ML-based models are then developed to interpret the audio data from the Thingy:52's microphone to determine the user's location within the designated areas. A graphical user interface (GUI) and the M5 Core2 platform will then display the determined location and graphical representations of the audio data received.
 
 
 ## Network
