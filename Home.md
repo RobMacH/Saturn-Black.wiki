@@ -21,6 +21,13 @@ The system integration requires the functionality of the onboard microphone from
 
 
 ## Network
-
+Communication between the Thingy:52, PC, and M5 Core2 is handled with [MQTT](https://mqtt.org/). Each device transmits with their own topic, and subscribes to each other as necessary. Messages are sent in [JSON](https://en.wikipedia.org/wiki/JSON#Syntax) format and contain the following:
+`
+{
+ "deviceName":"PC/T52/M5",
+ "data":XXX
+}
+`
+The PC subscribes to the Thingy:52 to receive audio data, then the M5 Core2 subscribes to the PC for the ML output for data display.
 
 ## KPI's
