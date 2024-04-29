@@ -14,6 +14,11 @@ Welcome to the Saturn-Black wiki! This project revolves around developing an AI 
 
 ## DIKW Pyramid
 
+Data - The audio signal from the Thingy:52
+Information - The frequency analysis of the audio signal
+Knowledge - The ML model's training data
+Wisdom - The location of the Thingy:52
+
 
 ## System Integration
 
