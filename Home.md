@@ -14,10 +14,17 @@ Welcome to the Saturn-Black wiki! This project revolves around developing an AI 
 
 ## DIKW Pyramid
 
-Data - The audio signal from the Thingy:52
-Information - The frequency analysis of the audio signal
-Knowledge - The ML model's training data
-Wisdom - The location of the Thingy:52
+### Data 
+The audio signal from the Thingy:52 - Raw acoustic data of the T52's surroundings
+
+### Information
+The Fourier Transform of the audio signal - The components of the audio signal broken into an N-dimensional array (where N is the number of specific frequencies we're looking for.) Where the values in each element corresponds to the strength of each component frequency.
+
+### Knowledge
+The ML model's training data - Using the training data collected by the T52, the ML model gains an understanding of where each location within each room is placed within the N-dimensional FT vector space; what each room sounds like.
+
+### Wisdom
+The location of the Thingy:52 - The ML model will predict the T52's location based on the FT frequency values.
 
 
 ## System Integration
