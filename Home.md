@@ -37,7 +37,8 @@ Communication between the Thingy:52, PC, and M5 Core2 is handled with [MQTT](htt
 
 `
 {
- "deviceName":"PC/T52/M5",
+ "deviceID":0/1/2, // 0 - Thingy:52, 1 - PC, 2 - M5
+
  "data":XXX
 }
 `
