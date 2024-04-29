@@ -45,3 +45,5 @@ Communication between the Thingy:52, PC, and M5 Core2 is handled with [MQTT](htt
 The PC subscribes to the Thingy:52 to receive audio data, then the M5 Core2 subscribes to the PC for the ML output for data display.
 
 ## KPI's
+
+![](/home/lucas/Downloads/System_Overview.jpg)
