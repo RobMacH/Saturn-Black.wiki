@@ -4,7 +4,7 @@ Welcome to the Saturn-Black wiki! This project revolves around developing an AI 
 
 ## System Overview
 
-![](https://github.com/RobMacH/Saturn-Black/blob/main/System_Overview.jpg)
+![](https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/System_Overview.jpg)
 
 ## DIKW Pyramid
 
