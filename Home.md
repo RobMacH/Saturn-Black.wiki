@@ -40,8 +40,9 @@ The PC subscribes to the Thingy:52 to receive audio data, then the M5 Core2 subs
 
 ## KPI's
 
-1. Room localisation is accurate to within 2 meters.
-2. Can identify the activity being undertaken 70% of the time.
-3. Room identification is accurate 80% of the time.
-4. Application is responsive, can perform an accurate location/activity estimation within 5 seconds.
-5. Application performs updates in realtime as user moves around.
+1. Thingy52 can record live audio data efficiently
+2. Data can be broadcasted over Bluetooth on the Thingy
+3. Audio data is filtered and transformed for effective analysis
+4. AI model can classify audio data with reasonable accuracy
+5. Room localisation can be performed and communicated to user visually
+
