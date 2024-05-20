@@ -46,3 +46,13 @@ The PC subscribes to the Thingy:52 to receive audio data, then the M5 Core2 subs
 4. M5 Core2 can visually represent 20/20 of the available rooms in GP South when indicated by MQTT
 5. Room localisation can be performed as close as 2 metres and communicated to user visually 
 
+# Team
+## Team Roles
+Rob - AI Model
+Lucas - GUI
+Hannah - Microphone
+
+## Team Photo
+[!](https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/Team.JPG)
+
+
