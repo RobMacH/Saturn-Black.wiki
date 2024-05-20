@@ -1,3 +1,4 @@
+## VGA Display
 The location of the user is shown to the user via the VGA Monitor (M5 Core2) which receives location data through MQTT from the GUI.
 
 <img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/VGA_1.JPG" alt="VGA_1" width="400"/>
