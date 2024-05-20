@@ -48,9 +48,9 @@ The PC subscribes to the Thingy:52 to receive audio data, then the M5 Core2 subs
 
 # Team
 ## Team Roles
-Rob - AI Model\
-Lucas - GUI\
-Hannah - Microphone
+Robert MacHunter - AI Model\
+Lucas Schuurmans-Stekhoven - GUI\
+Hannah Khouri- Microphone
 
 ## Team Photo
 <img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/Team.JPG" alt="CM" width="400"/>
