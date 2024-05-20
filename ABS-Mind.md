@@ -24,3 +24,8 @@ Once the data has been sanitised, we split it into training and testing data. Th
 
 ### Prediction
 The best k-NN model is used to predict the class of new audio samples. The input is run through the same preprocessing steps as the training and test data, then fed to the model to predict the class. This can be done in real-time as new audio data comes in.
+
+# Progress
+The ABS mind is able to classify AudioMNIST audio samples with an accuracy of 42%
+![A confusion matrix with real class on the y-axis and predicted class on the x-axis](https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/cm_15_(k%3D49).png)
+![A line graph showing the accuracy of k-NN models of different k values, the highest is k=49 with an accuracy of 42%](https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/k_acc_15.png)
