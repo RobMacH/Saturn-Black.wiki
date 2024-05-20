@@ -28,4 +28,4 @@ The best k-NN model is used to predict the class of new audio samples. The input
 # Progress
 The ABS mind is able to classify AudioMNIST audio samples with an accuracy of 42%
 
-<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/cm_15_(k%3D49).png" alt="CM" width="600"/> <img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/k_acc_15.png" alt="k accuracy" width="600"/>
+<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/cm_15_(k%3D49).png" alt="CM" width="400"/> <img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/k_acc_15.png" alt="k accuracy" width="400"/>
