@@ -31,7 +31,7 @@ The best k-NN model is used to predict the class of new audio samples. The input
 17/5/24 - Changed how the data is constructed, improved sampling, removed frequencies above 7kHz, accuracy = 24%\
 18/5/24 - Finished data preprocessing\
 19/5/24 - Reduced dimensionality in dataset, accuracy = 32%\
-20/5/24 - Changed training dataset, accuracy = 42%\
+20/5/24 - Changed training dataset, accuracy = 42%
 
 The ABS mind is currently able to classify AudioMNIST audio samples with an accuracy of 42%
 
