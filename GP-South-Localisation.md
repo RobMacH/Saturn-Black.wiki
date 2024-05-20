@@ -4,9 +4,10 @@ The location of the user is shown to the user via the VGA Monitor (M5 Core2) whi
 <img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/VGA_1.JPG" alt="VGA_1" width="400"/>
 <img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/VGA_2.JPG" alt="VGA_2" width="400"/>
 
+## GP South Map
 Each frequency spectrum vector in the training data will be classified to a specific location in GP South. These map to classes (numbers) in the dataset, the mapping is as follows:
 
-## Level 2
+### Level 2
 <img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/GPS_L2_Map.png" alt="L2_MAP" width="600"/>
 
 0 - L2 West Dead End\
@@ -21,7 +22,7 @@ Each frequency spectrum vector in the training data will be classified to a spec
 9 - L2 Corridor Centre\
 10 - L2 Corridor East
 
-## Level 1
+### Level 1
 <img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/GPS_L1_Map.png" alt="L1_MAP" width="600"/>
 
 11 - L2 Stairwell East\
