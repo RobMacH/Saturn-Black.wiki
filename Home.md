@@ -48,8 +48,8 @@ The PC subscribes to the Thingy:52 to receive audio data, then the M5 Core2 subs
 
 # Team
 ## Team Roles
-Rob - AI Model
-Lucas - GUI
+Rob - AI Model\
+Lucas - GUI\
 Hannah - Microphone
 
 ## Team Photo
