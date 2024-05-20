@@ -40,9 +40,9 @@ The PC subscribes to the Thingy:52 to receive audio data, then the M5 Core2 subs
 
 ## KPI's
 
-1. Thingy52 can record live audio data efficiently
-2. Data can be broadcasted over Bluetooth on the Thingy
-3. Audio data is filtered and transformed for effective analysis
-4. AI model can classify audio data with reasonable accuracy
-5. Room localisation can be performed and communicated to user visually
+1. Thingy52 can record audio data for up to 30 seconds
+2. 100% of the audio data can be broadcasted over Bluetooth from the Thingy to the PC (32KB per second)
+3. AI model can classify audio data with at least 70% accuracy
+4. M5 Core2 can visually represent 20/20 of the available rooms in GP South when indicated by MQTT
+5. Room localisation can be performed as close as 2 metres and communicated to user visually 
 
