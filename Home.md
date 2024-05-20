@@ -53,6 +53,6 @@ Lucas Schuurmans-Stekhoven - GUI\
 Hannah Khouri- Microphone
 
 ## Team Photo
-<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/Team.JPG" alt="CM" width="400"/>
+<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/Team.JPG" alt="CM" width="400"/>\
 Left to right - Lucas, Robert, Hannah
 
