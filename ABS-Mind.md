@@ -27,7 +27,7 @@ The best k-NN model is used to predict the class of new audio samples. The input
 
 # Progress
 15/5/24 - Laid groundwork for ABS, changed from K-RR to K-NN\
-16/5/24 - Started data processing ABS_mind accuracy = 12%\
+16/5/24 - Started data processing, accuracy = 12%\
 17/5/24 - Changed how the data is constructed, improved sampling, removed frequencies above 7kHz, accuracy = 24%\
 18/5/24 - Finished data preprocessing\
 19/5/24 - Reduced dimensionality in dataset, accuracy = 32%\
