@@ -53,6 +53,6 @@ Lucas - GUI
 Hannah - Microphone
 
 ## Team Photo
-[!](https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/Team.JPG)
+<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/Team.JPG" alt="CM" width="400"/>
 
 
