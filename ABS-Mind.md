@@ -14,7 +14,7 @@ As k-NN is a [supervised learning](https://en.wikipedia.org/wiki/Supervised_lear
 4. Prediction
 
 ### Data Collection  
-Data collection is preformed by recording short audio segments from each location and tagging that data with the location identifier (6 - L2 Entry West, etc.)
+Data collection is preformed by recording short audio segments from each location and tagging that data with the location identifier (6 - L2 Entry West, etc.) For the purpose of development, the ABS mind was built to classify audio clips from the [AudioMNIST](https://github.com/soerenab/AudioMNIST) dataset, a dataset of audio clips of various participants saying the numbers 0 through 9; an audio version of the image [MNIST](https://en.wikipedia.org/wiki/MNIST_database) dataset.
 
 ### Data Preprocessing
 The data is processed and sanitised for training. As we use [dataframes](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) we must first ensure each file is the same length, so we pad with zeros on the front and back of each binary buffer to the length of the longest file. We then perform Fourier Analysis on each frame, this outputs the power of specific component frequencies of each audio file, and add that to an array. We then add the array of frames to one dataframe, we make the array and attach that as it is more efficient than adding the frames one at a time. We cut off any frequencies higher than 7kHz and take the logarithm of each power. We then attach a 'class' column to the dataframe to tell the AI where each Fourier power spectrum *should* be classified as.
