@@ -1,7 +1,7 @@
 The location of the user is shown to the user via the VGA Monitor (M5 Core2) which receives location data through MQTT from the GUI.
 
-<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/VGA_1.JPG" alt="VGA_1" width="500"/>
-<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/VGA_2.JPG" alt="VGA_2" width="500"/>
+<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/VGA_1.JPG" alt="VGA_1" width="400"/>
+<img src="https://github.com/RobMacH/Saturn-Black/blob/main/wiki_images/VGA_2.JPG" alt="VGA_2" width="400"/>
 
 Each frequency spectrum vector in the training data will be classified to a specific location in GP South. These map to classes (numbers) in the dataset, the mapping is as follows:
 
